@@ -23,6 +23,7 @@ resource "aws_s3_bucket" "uut" {
 
   force_destroy = true
 }
+
 resource "aws_s3_bucket_ownership_controls" "uut" {
   bucket = aws_s3_bucket.uut.id
 
